@@ -1,0 +1,21 @@
+<!doctype html>
+<!-- The offline canvas cockpit and its accessible mission status. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f19">
+  <title>Starlight Salvage</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #080f19; }
+    #game { position: fixed; inset: 0; display: block; width: 100%; height: 100%; touch-action: none; }
+    #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    canvas:focus-visible { outline: 2px solid #72e0d3; outline-offset: -3px; }
+  </style>
+</head>
+<body>
+  <canvas id="game" tabindex="0" aria-label="Starlight Salvage. Pilot the Kestrel with WASD or arrows, scan with Space, dock with F, and open the star map with M."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
